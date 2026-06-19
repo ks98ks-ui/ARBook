@@ -34,6 +34,12 @@ public class ImageTracker : MonoBehaviour
         var go = Instantiate(dictPrefab[name], img.transform);
         go.transform.localPosition = Vector3.zero;
 
+        if (name == "UrsaMajor")
+        {
+            go.transform.localScale = Vector3.one * 0.1f;
+            go.transform.localPosition = new Vector3(0f, 0f, 0.05f);
+        }
+
         dictSpawn[name] = go;
     }
 
